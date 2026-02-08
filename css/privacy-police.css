@@ -1,0 +1,94 @@
+.privacy-content {
+            line-height: 1.8;
+            margin-top: 20px;
+}
+        
+.privacy-section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+}
+        
+.privacy-section:last-child {
+            border-bottom: none;
+}
+        
+.back-link {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 20px;
+            color: #3498db;
+            text-decoration: none;
+}
+        
+.back-link:hover {
+            text-decoration: underline;
+        }
+        
+.back-icon {
+            width: 16px;
+            height: 16px;
+            margin-right: 8px;
+}
+        
+.privacy-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+            vertical-align: middle;
+}
+        
+.privacy-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+}
+        
+.shield-icon {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 15px;
+}
+        
+.contact-details {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+}
+        
+.contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+}
+        
+.contact-icon {
+            width: 20px;
+            height: 20px;
+            margin-right: 10px;
+}
+        
+ol.roman {
+            list-style-type: upper-roman;
+}
+        
+ol.alpha {
+            list-style-type: lower-alpha;
+}
+        
+.update-info {
+            background-color: #e8f4fc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border-left: 4px solid #3498db;
+}
+        
+.update-icon {
+            width: 24px;
+            height: 24px;
+            margin-right: 10px;
+            vertical-align: middle;
+}

@@ -1,0 +1,22 @@
+        .article-content {
+            line-height: 1.8;
+            margin-top: 20px;
+        }
+        
+        .article-meta {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }

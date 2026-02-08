@@ -1,0 +1,278 @@
+        .confirmation-container {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .success-card {
+            background: #ffffff;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .success-icon {
+            width: 70px;
+            height: 70px;
+            background: #27ae60;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .success-icon i {
+            font-size: 32px;
+            color: white;
+        }
+        
+        .confirmation-title {
+            color: #27ae60;
+            font-size: 26px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .confirmation-subtitle {
+            color: #2c3e50;
+            font-size: 18px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+        
+        .confirmation-text {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        
+        .green-bar {
+            height: 5px;
+            background: #27ae60;
+            margin: -30px -30px 25px -30px;
+            border-radius: 8px 8px 0 0;
+        }
+        
+        .email-notice {
+            background-color: #e8f8f4;
+            border-left: 4px solid #27ae60;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        
+        .email-notice h4 {
+            color: #27ae60;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .email-notice h4 i {
+            margin-right: 8px;
+        }
+        
+        .process-steps {
+            background-color: #f8f9fa;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .step:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .step-number {
+            background-color: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 12px;
+        }
+        
+        .step-content h4 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 16px;
+        }
+        
+        .step-content p {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .urgent-help {
+            background: #3498db;
+            color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+        
+        .urgent-help h3 {
+            color: white;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .email-button {
+            display: inline-block;
+            background-color: white;
+            color: #3498db;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-weight: 600;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        
+        .email-button:hover {
+            background-color: #f8f9fa;
+        }
+        
+        .advice-box {
+            background-color: #f0f7ff;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            text-align: left;
+        }
+        
+        .advice-box h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .advice-box h3 i {
+            color: #f39c12;
+            margin-right: 8px;
+        }
+        
+        .advice-box ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .advice-box li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .button-group {
+            display: flex;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .green-button {
+            background: #27ae60;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 8px;
+        }
+        
+        .green-button:hover {
+            background: #219653;
+        }
+        
+        .blue-button {
+            background: transparent;
+            color: #3498db;
+            padding: 12px 24px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 8px;
+            border: 2px solid #3498db;
+        }
+        
+        .blue-button:hover {
+            background-color: #3498db;
+            color: white;
+        }
+        
+        .info-lines {
+            margin-top: 20px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        
+        .info-lines p {
+            margin: 5px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .success-card {
+                padding: 20px;
+            }
+            
+            .green-bar {
+                margin: -20px -20px 20px -20px;
+            }
+            
+            .confirmation-title {
+                font-size: 22px;
+            }
+            
+            .button-group {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .green-button, .blue-button {
+                margin: 8px 0;
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .confirmation-container {
+                padding: 10px;
+            }
+            
+            .success-icon {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .success-icon i {
+                font-size: 28px;
+            }
+        }
